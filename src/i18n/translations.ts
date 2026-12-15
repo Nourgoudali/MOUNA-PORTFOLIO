@@ -301,7 +301,7 @@ export const translations: Record<Language, TranslationContent> = {
           'Votre demande a bien été validée. Vous pouvez également envoyer votre message directement par e-mail à mounawifak2004@gmail.com.',
         errorTitle: "Échec de l'envoi",
         errorMessage:
-          'Une erreur est survenue. Veuillez réessayer ou contacter directement par e-mail ou téléphone.',
+          'Une erreur est survenue. Veuillez réessayer ou contacter directement par e-mail.',
         sendAnother: 'Envoyer un autre message',
       },
     },
@@ -613,7 +613,7 @@ export const translations: Record<Language, TranslationContent> = {
           'Your inquiry has been validated. You can also send your message directly via email to mounawifak2004@gmail.com.',
         errorTitle: 'Submission failed',
         errorMessage:
-          'Something went wrong. Please try again or reach out directly by email or phone.',
+          'Something went wrong. Please try again or reach out directly by email.',
         sendAnother: 'Send another message',
       },
     },
@@ -925,7 +925,7 @@ export const translations: Record<Language, TranslationContent> = {
           'تم التحقق من بيانات رسالتك بنجاح. يمكنك أيضاً التواصل مباشرة عبر البريد الإلكتروني mounawifak2004@gmail.com.',
         errorTitle: 'تعذر الإرسال',
         errorMessage:
-          'حدث خطأ غير متوقع. يرجى المحاولة مرة أخرى أو التواصل مباشرة عبر الهاتف أو البريد الإلكتروني.',
+          'حدث خطأ غير متوقع. يرجى المحاولة مرة أخرى أو التواصل مباشرة عبر البريد الإلكتروني.',
         sendAnother: 'إرسال رسالة أخرى',
       },
     },

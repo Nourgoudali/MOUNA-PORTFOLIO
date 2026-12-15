@@ -1,4 +1,4 @@
-import { Globe, Mail, MapPin, PackageCheck, Phone } from 'lucide-react';
+import { Globe, Mail, MapPin, PackageCheck } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { Language } from '../types/portfolio';
 
@@ -62,15 +62,6 @@ export function Footer() {
               {t.footer.contactTitle}
             </h3>
             <ul className="space-y-2.5 text-sm">
-              <li>
-                <a
-                  href="tel:+212773613373"
-                  className="inline-flex items-center gap-2 hover:text-[#14B8A6] transition-colors"
-                >
-                  <Phone className="w-4 h-4 text-[#14B8A6]" aria-hidden="true" />
-                  <span dir="ltr">{t.contact.phoneValue}</span>
-                </a>
-              </li>
               <li>
                 <a
                   href="mailto:mounawifak2004@gmail.com"
